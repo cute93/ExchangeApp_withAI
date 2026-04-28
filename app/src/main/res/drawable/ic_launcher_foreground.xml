@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- ₩ symbol simplified as currency icon -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,20 C35.2,20 20,35.2 20,54 C20,72.8 35.2,88 54,88 C72.8,88 88,72.8 88,54 C88,35.2 72.8,20 54,20Z M66,40 L58,40 L54,52 L50,40 L42,40 L50,60 L42,60 L42,64 L52,64 L52,68 L42,68 L42,72 L52,72 L52,76 L56,76 L56,72 L66,72 L66,68 L56,68 L56,64 L66,64 L66,60 L58,60Z" />
+</vector>
